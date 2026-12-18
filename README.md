@@ -6,6 +6,12 @@ Built to run **100% free of hosting or third-party scheduling fees** on your own
 
 ---
 
+## Dashboard Preview
+
+![InstaKgram Dashboard Preview](docs/dashboard-preview.png)
+
+---
+
 ## Key Features
 
 - **Local Folder Scanner & Deduplication**
